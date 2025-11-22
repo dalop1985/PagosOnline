@@ -1,0 +1,17 @@
+<div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
+  <img src="{{ logo_url }}" alt="Logo" style="max-width: 200px; display: block; margin-bottom: 20px;">
+  <h2>¡Registro exitoso!</h2>
+  <p>Hola <strong>{{ nombre }}</strong>,</p>
+  <p>Tu cuenta ha sido creada en el Portal Ciudadano del {{ nombre }}.</p>
+  <p>⚠️ <strong>Tu cuenta está pendiente de validación</strong> por parte del municipio.
+     Recibirás una notificación cuando sea aprobada.</p>
+
+  <p>¿Olvidaste tu contraseña?
+     <a href="http://localhost:5173/recuperar-contrasena" style="color: #1e40af;">Restablécela aquí</a>
+  </p>
+
+  <hr style="margin: 30px 0;">
+  <p><strong>{{ nombre }}</strong><br>{{ direccion }}<br>Tel: {{ telefono }}<br>
+     <a href="{{ sitio_web }}">{{ sitio_web }}</a>
+  </p>
+</div>

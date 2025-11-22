@@ -1,0 +1,9 @@
+from django.apps import AppConfig
+
+
+class AnunciosConfig(AppConfig):
+    default_auto_field = 'django.db.models.BigAutoField'
+    name = 'anuncios'
+
+    def ready(self):
+        import anuncios.signals  # Importar señales si existen

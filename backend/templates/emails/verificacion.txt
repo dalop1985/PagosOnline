@@ -1,0 +1,8 @@
+¡Bienvenido al Portal Ciudadano!
+
+Tu código de verificación es: {{ codigo }}
+Este código expira en 10 minutos.
+
+{{ nombre }}
+{{ direccion }}
+Tel: {{ telefono }}

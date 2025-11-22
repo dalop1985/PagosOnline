@@ -1,0 +1,2 @@
+import{j as r,R as a}from"./radix-9d784c71.js";import{r as t}from"./react-280e31ee.js";import{c as m,b as i}from"./badge-5e8b8907.js";const l=i("text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"),d=t.forwardRef(({className:e,...o},s)=>r(a,{ref:s,className:m(l(),e),...o}));d.displayName=a.displayName;export{d as L};
+//# sourceMappingURL=label-e0bf56b1.js.map

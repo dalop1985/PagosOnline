@@ -1,0 +1,13 @@
+¡Registro exitoso!
+
+Hola {{ nombre }},
+
+Tu cuenta ha sido creada en el Portal Ciudadano del {{ nombre }}.
+Tu cuenta está pendiente de validación por parte del municipio.
+
+¿Olvidaste tu contraseña? Restablécela aquí: http://localhost:5173/recuperar-contrasena
+
+{{ nombre }}
+{{ direccion }}
+Tel: {{ telefono }}
+{{ sitio_web }}

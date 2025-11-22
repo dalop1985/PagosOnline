@@ -1,0 +1,9 @@
+Restablece tu contraseña
+
+Tu código de recuperación es: {{ codigo }}
+Ingresa este código en el portal para crear una nueva contraseña.
+Este código expira en 10 minutos.
+
+{{ nombre }}
+{{ direccion }}
+Tel: {{ telefono }}
